@@ -2,8 +2,6 @@
 
 ## AI Retail Theft Detection System
 
----
-
 ## Project Structure
 
 ```
@@ -74,8 +72,6 @@ Real-time object detection and tracking using YOLOv8.
 Suspicious behavior detection like concealment and item disappearance.  
 Automated risk scoring and instant alert generation.  
 Centralized cloud dashboard for monitoring multiple stores.  
-
----
 
 ## System Workflow
 
