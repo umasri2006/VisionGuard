@@ -1,0 +1,11 @@
+ultralytics
+opencv-python
+numpy
+flask
+torch
+torchvision
+scipy
+pandas
+matplotlib
+requests
+supabase
